@@ -1,0 +1,26 @@
+# Секреты
+.env
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Настройки редактора
+.idea/
+.vscode/
+
+# Системные файлы Mac
+.DS_Store
+
+# Файлы, которые создаёт Django
+db.sqlite3
+*.log
+media/
+staticfiles/
+
+# Кэш ruff
+.ruff_cache/
